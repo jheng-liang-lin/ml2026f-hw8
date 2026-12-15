@@ -774,7 +774,7 @@
                         ]);
     
                         const sourceSvg = normalizeSvgForMorph(rawSourceSvg, 1);
-                        const targetSvg = normalizeSvgForMorph(rawTargetSvg, 1.5);
+                        const targetSvg = normalizeSvgForMorph(rawTargetSvg, 1.4);
     
                         createCard(pair, sourceSvg, targetSvg);
                     })
