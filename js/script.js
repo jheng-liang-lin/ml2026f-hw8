@@ -497,8 +497,10 @@
                     : sorted[middle];
             }
             
-            const centerX = getMedian(allPoints.map(point => point.x));
-            const centerY = getMedian(allPoints.map(point => point.y));
+            //const centerX = getMedian(allPoints.map(point => point.x));
+            //const centerY = getMedian(allPoints.map(point => point.y));
+            const centerX = (minX + maxX) / 2;
+            const centerY = (minY + maxY) / 2;
             
             const offsetX = NORMALIZED_SIZE / 2 - centerX * finalScale;
             const offsetY = NORMALIZED_SIZE / 2 - centerY * finalScale;
