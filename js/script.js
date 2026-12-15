@@ -523,7 +523,7 @@
                 }));
                 const commands = [];
                 let previous = null;
-                const gapThreshold = Math.max(50, Math.hypot(boxWidth, boxHeight) / 45 * scale);
+                const gapThreshold = Math.max(9, Math.hypot(boxWidth, boxHeight) / 45 * scale);
                 for (const point of points) {
                     const separated = previous && Math.hypot(point.x - previous.x, point.y - previous.y) > gapThreshold;
                     commands.push(`${!previous || separated ? "M" : "L"} ${point.x.toFixed(3)} ${point.y.toFixed(3)}`);
