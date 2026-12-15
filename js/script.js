@@ -586,7 +586,7 @@
                     ]);
 
                     const neatSvg = normalizeSvgForMorph(rawNeatSvg, 1);
-                    const roughSvg = normalizeSvgForMorph(rawRoughSvg, 1.5);
+                    const roughSvg = normalizeSvgForMorph(rawRoughSvg, 1.4);
 
                     const sourcePaths = [...neatSvg.querySelectorAll("path")];
                     const targetPaths = [...roughSvg.querySelectorAll("path")];
@@ -772,7 +772,7 @@
                         ]);
     
                         const sourceSvg = normalizeSvgForMorph(rawSourceSvg, 1);
-                        const targetSvg = normalizeSvgForMorph(rawTargetSvg, 1.5);
+                        const targetSvg = normalizeSvgForMorph(rawTargetSvg, 1.4);
     
                         createCard(pair, sourceSvg, targetSvg);
                     })
