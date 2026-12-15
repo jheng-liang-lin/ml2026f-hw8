@@ -484,7 +484,8 @@
             
             const availableSize = NORMALIZED_SIZE - NORMALIZED_PADDING * 2;
             
-            const scale = availableSize / Math.max(boxWidth, boxHeight);
+            //const scale = availableSize / Math.max(boxWidth, boxHeight);
+            const scale = 1;
             
             const finalScale = scale * enlarge;
 
