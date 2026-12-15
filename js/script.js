@@ -55,7 +55,8 @@
         const { owner, repo } = getRepositoryInfo();
         const encodedPath = path.split("/").map(encodeURIComponent).join("/");
         const branch = config.branch || "main";
-        return `https://raw.githubusercontent.com/${encodeURIComponent(owner)}/${encodeURIComponent(repo)}/${encodeURIComponent(branch)}/${encodedPath}`;
+        //return `https://raw.githubusercontent.com/${encodeURIComponent(owner)}/${encodeURIComponent(repo)}/${encodeURIComponent(branch)}/${encodedPath}`;
+        return `./${encodedPath}`;
     }
 
 
